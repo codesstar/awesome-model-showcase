@@ -50,7 +50,7 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah"><img src="assets/gifs/claude-opus-5.6/001.gif" width="100%" alt="The Intelligence Explosion — a one-prompt presentation"></a><br>
 <b><a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah">The Intelligence Explosion — a one-prompt presentation</a></b><br>
-<sub>Claude Opus 5.6（⚠️ Not officially released） · <a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 29.8k · <a href="https://x.com/fluxxrider/status/2125622238481371372">▶ video</a></sub><br>
+<sub>Claude Opus 5.6 (⚠️ Not officially released) · <a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 29.8k · <a href="https://x.com/fluxxrider/status/2125622238481371372">▶ video</a></sub><br>
 <sub>A presentation on the future of AI and the intelligence explosion, made from one prompt; the graphics, motion and transitions were all its own choice. The prompt is in the creator's reply. Slow to load; best on a computer.</sub>
 </td>
 </tr>

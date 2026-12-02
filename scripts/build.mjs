@@ -34,7 +34,7 @@ function card(work, lang, prefix, showModel) {
   const url = workUrl(work)
   const name = escapeHtml(title(work, lang))
   const meta = [
-    showModel ? escapeHtml(work.model.name) + (work.model.status === 'unofficial' ? `（⚠️ ${s.unofficial}）` : '') : '',
+    showModel ? escapeHtml(work.model.name) + (work.model.status === 'unofficial' ? (lang === 'zh' ? `（⚠️ ${s.unofficial}）` : ` (⚠️ ${s.unofficial})`) : '') : '',
     `<a href="https://x.com/${work.author}">@${work.author}</a>`,
     work.likes != null ? `♥ ${formatLikes(work.likes)}` : '',
     work.url ? `<a href="${work.post}">${s.video}</a>` : '',
