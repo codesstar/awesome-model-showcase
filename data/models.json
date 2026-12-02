@@ -1,0 +1,140 @@
+{
+  "vendors": [
+    {
+      "id": "anthropic",
+      "name": "Anthropic · Claude",
+      "name_zh": "Anthropic · Claude",
+      "models": [
+        {
+          "id": "claude-fable-5.2",
+          "name": "Claude Fable 5.2",
+          "released": "2026-11-09",
+          "status": "live",
+          "keywords": [
+            "Fable 5.2"
+          ],
+          "upstream": "fengyiqicoder/awesome-fable-5.2"
+        },
+        {
+          "id": "claude-opus-5.5",
+          "name": "Claude Opus 5.5",
+          "released": "2026-09-22",
+          "status": "live",
+          "keywords": [
+            "Opus 5.5"
+          ],
+          "upstream": "fengyiqicoder/awesome-opus-5.5"
+        }
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI · GPT",
+      "name_zh": "OpenAI · GPT",
+      "models": [
+        {
+          "id": "gpt-6.2-astra",
+          "name": "GPT-6.2 Astra",
+          "released": "2026-11-17",
+          "status": "planned",
+          "keywords": [
+            "GPT-6.2 Astra",
+            "GPT-6.2"
+          ]
+        },
+        {
+          "id": "gpt-6.2-sol",
+          "name": "GPT-6.2 Sol",
+          "released": "2026-11-17",
+          "status": "planned",
+          "keywords": [
+            "GPT-6.2 Sol"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "google",
+      "name": "Google · Gemini",
+      "name_zh": "Google · Gemini",
+      "models": [
+        {
+          "id": "gemini-4-neon",
+          "name": "Gemini 4 Neon",
+          "released": "2026-11-18",
+          "status": "planned",
+          "keywords": [
+            "Gemini 4 Neon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "name_zh": "DeepSeek 深度求索",
+      "models": [
+        {
+          "id": "deepseek-v4.1-flash",
+          "name": "DeepSeek V4.1 Flash",
+          "released": "2026-10-17",
+          "status": "planned",
+          "keywords": [
+            "DeepSeek V4.1",
+            "deepseek-flash"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alibaba",
+      "name": "Alibaba · Qwen",
+      "name_zh": "阿里 · 通义千问",
+      "models": [
+        {
+          "id": "qwen4-max",
+          "name": "Qwen4-Max",
+          "released": "2026-11-16",
+          "status": "planned",
+          "keywords": [
+            "Qwen4-Max",
+            "Qwen4 Max"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moonshot",
+      "name": "Moonshot · Kimi",
+      "name_zh": "月之暗面 · Kimi",
+      "models": [
+        {
+          "id": "kimi-k3.1-pro",
+          "name": "Kimi K3.1 Pro",
+          "released": "2026-11-06",
+          "status": "planned",
+          "keywords": [
+            "Kimi K3.1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zhipu",
+      "name": "Zhipu · GLM",
+      "name_zh": "智谱 · GLM",
+      "models": [
+        {
+          "id": "glm-5.4",
+          "name": "GLM-5.4",
+          "released": "2026-11-23",
+          "status": "planned",
+          "keywords": [
+            "GLM-5.4",
+            "GLM 5.4"
+          ]
+        }
+      ]
+    }
+  ]
+}

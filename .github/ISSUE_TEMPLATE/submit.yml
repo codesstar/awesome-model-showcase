@@ -1,0 +1,39 @@
+name: Submit a work · 投稿作品
+description: Something built with a new AI model that opens in a browser
+title: "[Submit] "
+labels: ["submission"]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Model · 模型
+      description: Which model was it made with? e.g. Claude Fable 5.2, GPT-6.2 Astra, Qwen4-Max
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Work link · 作品链接
+      description: Must open directly in a browser (game, 3D scene, web page, tool, or a repo with the source). Leave empty for video-only demos.
+      placeholder: https://
+  - type: input
+    id: post
+    attributes:
+      label: Original post · 原帖链接
+      description: The post on X (or elsewhere) where the creator says which model they used.
+      placeholder: https://x.com/...
+    validations:
+      required: true
+  - type: input
+    id: creator
+    attributes:
+      label: Creator · 作者
+      placeholder: "@handle"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: One sentence on what it is · 一句话说明
+    validations:
+      required: true
