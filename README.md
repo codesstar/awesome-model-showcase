@@ -5,8 +5,8 @@
 <h3>Things built with the newest AI models that you can actually open — organized by vendor and model.</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Works](https://img.shields.io/badge/Works-1244-6b4eff)
-![Model](https://img.shields.io/badge/Model-2-ff7a59)
+![Works](https://img.shields.io/badge/Works-1266-6b4eff)
+![Model](https://img.shields.io/badge/Model-3-ff7a59)
 ![updated](https://img.shields.io/badge/updated-2026--12--02-2ea44f)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
@@ -14,7 +14,7 @@
 
 </div>
 
-1244 works across 2 models, each with a GIF preview and creator credit. Updated as new models ship.
+1266 works across 3 models, each with a GIF preview and creator credit. Updated as new models ship.
 
 ## 📑 Index
 
@@ -22,6 +22,7 @@
 |---|---|---|---|
 | **Anthropic · Claude** | [Claude Fable 5.2](#claude-fable-52) | 2026-11-09 | 439 |
 |  | [Claude Opus 5.5](#claude-opus-55) | 2026-09-22 | 805 |
+|  | [Claude Opus 5.6](#claude-opus-56) | ⚠️ Not officially released | 22 |
 | **OpenAI · GPT** | GPT-6.2 Astra | 2026-11-17 | Collecting |
 |  | GPT-6.2 Sol | 2026-11-17 | Collecting |
 | **Google · Gemini** | Gemini 4 Neon | 2026-11-18 | Collecting |
@@ -47,13 +48,19 @@
 <sub>What Fable 5.2 and Mythos 5.2 built across fields during testing.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah"><img src="assets/gifs/claude-opus-5.6/001.gif" width="100%" alt="The Intelligence Explosion — a one-prompt presentation"></a><br>
+<b><a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah">The Intelligence Explosion — a one-prompt presentation</a></b><br>
+<sub>Claude Opus 5.6（⚠️ Not officially released） · <a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 29.8k · <a href="https://x.com/fluxxrider/status/2125622238481371372">▶ video</a></sub><br>
+<sub>A presentation on the future of AI and the intelligence explosion, made from one prompt; the graphics, motion and transitions were all its own choice. The prompt is in the creator's reply. Slow to load; best on a computer.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/claude-opus-5.5/002.gif" width="100%" alt="usaciv: the United States as a strategy game"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv: the United States as a strategy game</a></b><br>
 <sub>Claude Opus 5.5 · <a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.4k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ video</a></sub><br>
 <sub>A Civilization-style map of the US filled with real data. Opus 5.5 pulled and reconciled 31 public sources (Census, BEA, BLS, NOAA, FAA and more) onto one 25 km hex grid over 7 hours and 45K lines of code.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/DilumSanjaya/status/2106426962738880879"><img src="assets/gifs/claude-opus-5.5/125.gif" width="100%" alt="Warehouse software that plays like a strategy game"></a><br>
 <b><a href="https://x.com/DilumSanjaya/status/2106426962738880879">Warehouse software that plays like a strategy game</a></b><br>
@@ -65,12 +72,6 @@
 <b><a href="https://x.com/AIMind_Ai/status/2107435499686154557">A cow that runs on its udder</a></b><br>
 <sub>Claude Opus 5.5 · <a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · ♥ 24.6k</sub><br>
 <sub></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://starrynightrider.com"><img src="assets/gifs/claude-fable-5.2/173.gif" width="100%" alt="Starry Nightrider"></a><br>
-<b><a href="https://starrynightrider.com">Starry Nightrider</a></b><br>
-<sub>Claude Fable 5.2 · <a href="https://x.com/ebbyamir">@ebbyamir</a> · ♥ 17.9k · <a href="https://x.com/ebbyamir/status/2120284261089673376">▶ video</a></sub><br>
-<sub>Van Gogh riding through his Starry Night, as a game.</sub>
 </td>
 </tr>
 </table>
@@ -225,6 +226,57 @@ Works added in the last 3 days, sorted by likes.
 
 <p align="center"><b><a href="models/anthropic/claude-opus-5.5.md">View all 805 →</a></b></p>
 
+<a id="claude-opus-56"></a>
+
+### Claude Opus 5.6 · 22 works · not officially released
+
+> ⚠️ Claude Opus 5.6 has not been officially released. Some users report being routed to it, and every entry here is the creator's own claim. We check that the links open, but cannot verify which model is behind them.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah"><img src="assets/gifs/claude-opus-5.6/001.gif" width="100%" alt="The Intelligence Explosion — a one-prompt presentation"></a><br>
+<b><a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah">The Intelligence Explosion — a one-prompt presentation</a></b><br>
+<sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 29.8k · <a href="https://x.com/fluxxrider/status/2125622238481371372">▶ video</a></sub><br>
+<sub>A presentation on the future of AI and the intelligence explosion, made from one prompt; the graphics, motion and transitions were all its own choice. The prompt is in the creator's reply. Slow to load; best on a computer.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/the-tea-ride"><img src="assets/gifs/claude-opus-5.6/002.gif" width="100%" alt="The Tea Ride — an 81.6-second film"></a><br>
+<b><a href="https://github.com/ChetasLua/the-tea-ride">The Tea Ride — an 81.6-second film</a></b><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 5.4k · <a href="https://x.com/chetaslua/status/2125253343480275008">▶ video</a></sub><br>
+<sub>An 81.6-second film in one HTML file where a single score drives both the synth and the picture. Pure three.js: every mesh, texture and note is code, zero assets.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/noroi-iwai"><img src="assets/gifs/claude-opus-5.6/003.gif" width="100%" alt="Noroi Iwai — a 114-second anime short"></a><br>
+<b><a href="https://github.com/ChetasLua/noroi-iwai">Noroi Iwai — a 114-second anime short</a></b><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 4.3k · <a href="https://x.com/chetaslua/status/2125331978891461023">▶ video</a></sub><br>
+<sub>A 114-second anime fan film drawn, animated, scored and sung entirely in code: Python for the picture, zero-dependency JavaScript for the sound. The prompt is in the post image.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/chetaslua/status/2125226204764733481"><img src="assets/gifs/claude-opus-5.6/014.gif" width="100%" alt="An anime short in pure code"></a><br>
+<b><a href="https://x.com/chetaslua/status/2125226204764733481">An anime short in pure code</a></b><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 3.6k</sub><br>
+<sub></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/fluxxrider/status/2125639426416202093"><img src="assets/gifs/claude-opus-5.6/015.gif" width="100%" alt="A video about recursive self-improvement"></a><br>
+<b><a href="https://x.com/fluxxrider/status/2125639426416202093">A video about recursive self-improvement</a></b><br>
+<sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 2.5k</sub><br>
+<sub></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/LeeLinAI123/status/2125403314221142191"><img src="assets/gifs/claude-opus-5.6/016.gif" width="100%" alt="Every frame drawn in Python"></a><br>
+<b><a href="https://x.com/LeeLinAI123/status/2125403314221142191">Every frame drawn in Python</a></b><br>
+<sub><a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · ♥ 2.1k</sub><br>
+<sub></sub>
+</td>
+</tr>
+</table>
+
+<p align="center"><b><a href="models/anthropic/claude-opus-5.6.md">View all 22 →</a></b></p>
+
 ---
 
 ## OpenAI · GPT
@@ -273,7 +325,7 @@ All works belong to their creators. This list only indexes them with a few-secon
 
 ## Credits
 
-Entries for some models were seeded from [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2), [fengyiqicoder/awesome-opus-5.5](https://github.com/fengyiqicoder/awesome-opus-5.5) (CC0 1.0). Thank you.
+Entries for some models were seeded from [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2), [fengyiqicoder/awesome-opus-5.5](https://github.com/fengyiqicoder/awesome-opus-5.5), [fengyiqicoder/awesome-opus-5.6](https://github.com/fengyiqicoder/awesome-opus-5.6) (CC0 1.0). Thank you.
 
 ## License
 

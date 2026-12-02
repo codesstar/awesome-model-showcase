@@ -5,8 +5,8 @@
 <h3>用最新 AI 模型做出来、能直接打开的作品，按厂商和模型分类整理。</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![作品](https://img.shields.io/badge/%E4%BD%9C%E5%93%81-1244-6b4eff)
-![模型](https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-2-ff7a59)
+![作品](https://img.shields.io/badge/%E4%BD%9C%E5%93%81-1266-6b4eff)
+![模型](https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-3-ff7a59)
 ![更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--02-2ea44f)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
@@ -14,7 +14,7 @@
 
 </div>
 
-共收录 1244 个作品，覆盖 2 个模型，每个作品都附动图预览和作者署名。有新模型发布就更新。
+共收录 1266 个作品，覆盖 3 个模型，每个作品都附动图预览和作者署名。有新模型发布就更新。
 
 ## 📑 目录
 
@@ -22,6 +22,7 @@
 |---|---|---|---|
 | **Anthropic · Claude** | [Claude Fable 5.2](#claude-fable-52) | 2026-11-09 | 439 |
 |  | [Claude Opus 5.5](#claude-opus-55) | 2026-09-22 | 805 |
+|  | [Claude Opus 5.6](#claude-opus-56) | ⚠️ 未官方发布 | 22 |
 | **OpenAI · GPT** | GPT-6.2 Astra | 2026-11-17 | 收录中 |
 |  | GPT-6.2 Sol | 2026-11-17 | 收录中 |
 | **Google · Gemini** | Gemini 4 Neon | 2026-11-18 | 收录中 |
@@ -47,13 +48,19 @@
 <sub>What Fable 5.2 and Mythos 5.2 built across fields during testing.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah"><img src="assets/gifs/claude-opus-5.6/001.gif" width="100%" alt="智能爆炸 · 一条提示词做的演示文稿"></a><br>
+<b><a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah">智能爆炸 · 一条提示词做的演示文稿</a></b><br>
+<sub>Claude Opus 5.6（⚠️ 未官方发布） · <a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 29.8k · <a href="https://x.com/fluxxrider/status/2125622238481371372">▶ 视频</a></sub><br>
+<sub>一条提示词一次做成的「AI 未来与智能爆炸」演示文稿，动效、图形、转场全由它自己决定；提示词在作者自己的跟帖里。加载慢，建议用电脑看</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/claude-opus-5.5/002.gif" width="100%" alt="usaciv 用真实数据做的美国文明地图"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv 用真实数据做的美国文明地图</a></b><br>
 <sub>Claude Opus 5.5 · <a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.4k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 视频</a></sub><br>
 <sub>把美国做成《文明》式策略地图：Opus 5.5 下载并整理了人口普查、GDP、就业、电厂、港口等 31 个公开数据源，统一到 25 公里六边形网格上，跑了 7 小时、写了 4.5 万行代码</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/DilumSanjaya/status/2106426962738880879"><img src="assets/gifs/claude-opus-5.5/125.gif" width="100%" alt="像玩策略游戏一样管理仓库的工业软件界面"></a><br>
 <b><a href="https://x.com/DilumSanjaya/status/2106426962738880879">像玩策略游戏一样管理仓库的工业软件界面</a></b><br>
@@ -65,12 +72,6 @@
 <b><a href="https://x.com/AIMind_Ai/status/2107435499686154557">一头用乳房跑步的奶牛</a></b><br>
 <sub>Claude Opus 5.5 · <a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · ♥ 24.6k</sub><br>
 <sub></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://starrynightrider.com"><img src="assets/gifs/claude-fable-5.2/173.gif" width="100%" alt="Starry Nightrider 星夜骑行"></a><br>
-<b><a href="https://starrynightrider.com">Starry Nightrider 星夜骑行</a></b><br>
-<sub>Claude Fable 5.2 · <a href="https://x.com/ebbyamir">@ebbyamir</a> · ♥ 17.9k · <a href="https://x.com/ebbyamir/status/2120284261089673376">▶ 视频</a></sub><br>
-<sub>梵高骑车穿过他的《星夜》</sub>
 </td>
 </tr>
 </table>
@@ -225,6 +226,57 @@
 
 <p align="center"><b><a href="models/anthropic/claude-opus-5.5.zh-CN.md">查看全部 805 个 →</a></b></p>
 
+<a id="claude-opus-56"></a>
+
+### Claude Opus 5.6 · 22 个作品 · 未官方发布
+
+> ⚠️ Claude Opus 5.6 还没有正式发布，有部分用户说自己被灰度路由到了它。这里每一条都是作者自己说用它做的；我们只核实链接能打开，没法核实背后到底是哪个模型。
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah"><img src="assets/gifs/claude-opus-5.6/001.gif" width="100%" alt="智能爆炸 · 一条提示词做的演示文稿"></a><br>
+<b><a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah">智能爆炸 · 一条提示词做的演示文稿</a></b><br>
+<sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 29.8k · <a href="https://x.com/fluxxrider/status/2125622238481371372">▶ 视频</a></sub><br>
+<sub>一条提示词一次做成的「AI 未来与智能爆炸」演示文稿，动效、图形、转场全由它自己决定；提示词在作者自己的跟帖里。加载慢，建议用电脑看</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/the-tea-ride"><img src="assets/gifs/claude-opus-5.6/002.gif" width="100%" alt="The Tea Ride 茶之旅 81.6 秒短片"></a><br>
+<b><a href="https://github.com/ChetasLua/the-tea-ride">The Tea Ride 茶之旅 81.6 秒短片</a></b><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 5.4k · <a href="https://x.com/chetaslua/status/2125253343480275008">▶ 视频</a></sub><br>
+<sub>一个 HTML 文件里的 81.6 秒短片，同一份乐谱同时驱动合成器和画面；纯 three.js，网格、贴图、音符全是代码，零素材</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/noroi-iwai"><img src="assets/gifs/claude-opus-5.6/003.gif" width="100%" alt="Noroi Iwai 114 秒动漫短片"></a><br>
+<b><a href="https://github.com/ChetasLua/noroi-iwai">Noroi Iwai 114 秒动漫短片</a></b><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 4.3k · <a href="https://x.com/chetaslua/status/2125331978891461023">▶ 视频</a></sub><br>
+<sub>画面、动画、配乐和演唱全用代码完成的 114 秒动漫同人短片：画面用 Python 画，声音用零依赖的 JavaScript 合成；提示词在原帖图片里</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/chetaslua/status/2125226204764733481"><img src="assets/gifs/claude-opus-5.6/014.gif" width="100%" alt="纯代码做的动漫短片"></a><br>
+<b><a href="https://x.com/chetaslua/status/2125226204764733481">纯代码做的动漫短片</a></b><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 3.6k</sub><br>
+<sub></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/fluxxrider/status/2125639426416202093"><img src="assets/gifs/claude-opus-5.6/015.gif" width="100%" alt="让它做一支讲递归自我改进（RSI）的视频"></a><br>
+<b><a href="https://x.com/fluxxrider/status/2125639426416202093">让它做一支讲递归自我改进（RSI）的视频</a></b><br>
+<sub><a href="https://x.com/fluxxrider">@fluxxrider</a> · ♥ 2.5k</sub><br>
+<sub></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/LeeLinAI123/status/2125403314221142191"><img src="assets/gifs/claude-opus-5.6/016.gif" width="100%" alt="每一帧都用 Python 画出来的动画，没用任何图像或视频模型"></a><br>
+<b><a href="https://x.com/LeeLinAI123/status/2125403314221142191">每一帧都用 Python 画出来的动画，没用任何图像或视频模型</a></b><br>
+<sub><a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · ♥ 2.1k</sub><br>
+<sub></sub>
+</td>
+</tr>
+</table>
+
+<p align="center"><b><a href="models/anthropic/claude-opus-5.6.zh-CN.md">查看全部 22 个 →</a></b></p>
+
 ---
 
 ## OpenAI · GPT
@@ -273,7 +325,7 @@
 
 ## 致谢
 
-部分模型的初始条目来自 [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2)、[fengyiqicoder/awesome-opus-5.5](https://github.com/fengyiqicoder/awesome-opus-5.5)（CC0 1.0），感谢原作者。
+部分模型的初始条目来自 [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2)、[fengyiqicoder/awesome-opus-5.5](https://github.com/fengyiqicoder/awesome-opus-5.5)、[fengyiqicoder/awesome-opus-5.6](https://github.com/fengyiqicoder/awesome-opus-5.6)（CC0 1.0），感谢原作者。
 
 ## License
 

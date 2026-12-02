@@ -24,6 +24,16 @@
             "Opus 5.5"
           ],
           "upstream": "fengyiqicoder/awesome-opus-5.5"
+        },
+        {
+          "id": "claude-opus-5.6",
+          "name": "Claude Opus 5.6",
+          "released": "",
+          "status": "unofficial",
+          "keywords": [
+            "Opus 5.6"
+          ],
+          "upstream": "fengyiqicoder/awesome-opus-5.6"
         }
       ]
     },

@@ -1,0 +1,530 @@
+[
+ {
+  "id": 1,
+  "category": "web",
+  "title": "The Intelligence Explosion — a one-prompt presentation",
+  "title_zh": "智能爆炸 · 一条提示词做的演示文稿",
+  "description": "A presentation on the future of AI and the intelligence explosion, made from one prompt; the graphics, motion and transitions were all its own choice. The prompt is in the creator's reply. Slow to load; best on a computer.",
+  "description_zh": "一条提示词一次做成的「AI 未来与智能爆炸」演示文稿，动效、图形、转场全由它自己决定；提示词在作者自己的跟帖里。加载慢，建议用电脑看",
+  "author": "fluxxrider",
+  "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
+  "extra_links": [],
+  "post": "https://x.com/fluxxrider/status/2125622238481371372",
+  "likes": 29854,
+  "preview": "assets/gifs/claude-opus-5.6/001.gif",
+  "preview_upstream": "https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.6/main/assets/gifs/001.gif",
+  "videos": [],
+  "added": "2026-11-26",
+  "origin": "community",
+  "via": "fengyiqicoder/awesome-opus-5.6"
+ },
+ {
+  "id": 2,
+  "category": "animation",
+  "title": "The Tea Ride — an 81.6-second film",
+  "title_zh": "The Tea Ride 茶之旅 81.6 秒短片",
+  "description": "An 81.6-second film in one HTML file where a single score drives both the synth and the picture. Pure three.js: every mesh, texture and note is code, zero assets.",
+  "description_zh": "一个 HTML 文件里的 81.6 秒短片，同一份乐谱同时驱动合成器和画面；纯 three.js，网格、贴图、音符全是代码，零素材",
+  "author": "chetaslua",
+  "url": "https://github.com/ChetasLua/the-tea-ride",
+  "extra_links": [],
+  "post": "https://x.com/chetaslua/status/2125253343480275008",
+  "likes": 5489,
+  "preview": "assets/gifs/claude-opus-5.6/002.gif",
+  "preview_upstream": "https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.6/main/assets/gifs/002.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2125253014906916864/vid/avc1/1920x1080/O9-21lK_qOdtFtG7.mp4?tag=29",
+    "duration_s": 81.6
+   }
+  ],
+  "added": "2026-11-26",
+  "origin": "community",
+  "via": "fengyiqicoder/awesome-opus-5.6"
+ },
+ {
+  "id": 3,
+  "category": "animation",
+  "title": "Noroi Iwai — a 114-second anime short",
+  "title_zh": "Noroi Iwai 114 秒动漫短片",
+  "description": "A 114-second anime fan film drawn, animated, scored and sung entirely in code: Python for the picture, zero-dependency JavaScript for the sound. The prompt is in the post image.",
+  "description_zh": "画面、动画、配乐和演唱全用代码完成的 114 秒动漫同人短片：画面用 Python 画，声音用零依赖的 JavaScript 合成；提示词在原帖图片里",
+  "author": "chetaslua",
+  "url": "https://github.com/ChetasLua/noroi-iwai",
+  "extra_links": [],
+  "post": "https://x.com/chetaslua/status/2125331978891461023",
+  "likes": 4309,
+  "preview": "assets/gifs/claude-opus-5.6/003.gif",
+  "preview_upstream": "https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.6/main/assets/gifs/003.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2125331795998851072/vid/avc1/1920x1080/lb0TP4K40Bl-PS3N.mp4?tag=29",
+    "duration_s": 114
+   }
+  ],
+  "added": "2026-11-26",
+  "origin": "community",
+  "via": "fengyiqicoder/awesome-opus-5.6"
+ },
+ {
+  "id": 4,
+  "category": "animation",
+  "title": "Bide — Danny Boy, sung by code",
+  "title_zh": "Bide：代码唱的《Danny Boy》",
+  "description": "Danny Boy sung by a voice written in plain Python and drawn by hand in code. No TTS, no samples, no libraries, one HTML file; the prompt is in the repo.",
+  "description_zh": "用纯 Python 写出的人声唱《Danny Boy》，画面也是代码手绘；不用 TTS、不用采样、不用库，一个 HTML 文件，仓库附提示词",
+  "author": "chetaslua",
+  "url": "https://github.com/ChetasLua/bide",
+  "extra_links": [],
+  "post": "https://x.com/chetaslua/status/2125288009990103316",
+  "likes": 947,
+  "preview": "assets/gifs/claude-opus-5.6/004.gif",
+  "preview_upstream": "https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.6/main/assets/gifs/004.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2125287849994092544/vid/avc1/1920x1080/W8xFwmMOw6rFg0fN.mp4?tag=29",
+    "duration_s": 151.75
+   }
+  ],
+  "added": "2026-11-26",
+  "origin": "community",
+  "via": "fengyiqicoder/awesome-opus-5.6"
+ },
+ {
+  "id": 5,
+  "category": "animation",
+  "title": "DON! — a 106-second One Piece fan film",
+  "title_zh": "DON! 106 秒《海贼王》同人动画",
+  "description": "A fan film drawn, scored and sung entirely in code. (The post says One Punch Man by mistake; the creator corrected it in a reply.)",
+  "description_zh": "画面、配乐、演唱全用代码完成的 106 秒同人动画（原帖误写成一拳超人，作者在跟帖里更正了）",
+  "author": "chetaslua",
+  "url": "https://github.com/ChetasLua/don-film",
+  "extra_links": [],
+  "post": "https://x.com/chetaslua/status/2125590864043082001",
+  "likes": 915,
+  "preview": "assets/gifs/claude-opus-5.6/005.gif",
+  "preview_upstream": "https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.6/main/assets/gifs/005.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2125590688180113408/vid/avc1/1920x1080/UXoxHankvtx_9Jym.mp4?tag=29",
+    "duration_s": 106
+   }
+  ],
+  "added": "2026-11-26",
+  "origin": "community",
+  "via": "fengyiqicoder/awesome-opus-5.6"
+ },
+ {
+  "id": 6,
+  "category": "animation",
+  "title": "Go Satori — a 118-second Dragon Ball fan anime",
+  "title_zh": "Go Satori 118 秒《龙珠》同人动画",
+  "description": "The creator calls the model \"Opus Next\". Picture drawn in Python, score and singing synthesized in zero-dependency JavaScript; the prompt is in the repo.",
+  "description_zh": "作者叫它「Opus Next」：118 秒同人动画，画面用 Python 画，配乐和演唱用零依赖 JavaScript 合成，仓库附提示词",
+  "author": "chetaslua",
+  "url": "https://github.com/ChetasLua/go-satori",
+  "extra_links": [],
+  "post": "https://x.com/chetaslua/status/2125533613907382396",
+  "likes": 655,
+  "preview": "assets/gifs/claude-opus-5.6/006.gif",
+  "preview_upstream": "https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.6/main/assets/gifs/006.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2125533382704762880/vid/avc1/1920x1080/43u6M-JkztVyqXBj.mp4?tag=29",
+    "duration_s": 118.666
+   }
+  ],
+  "added": "2026-11-26",
+  "origin": "community",
+  "via": "fengyiqicoder/awesome-opus-5.6"
+ },
+ {
+  "id": 7,
+  "category": "animation",
+  "title": "Opus Creates — a one-take film on its own WebGPU renderer",
+  "title_zh": "Opus Creates：自写 WebGPU 渲染器的一镜到底",
+  "description": "Two hours of work: it wrote its own WebGPU renderer from scratch, with no three.js, libraries or assets. A wave freezes into a cathedral, shards become birds, and it ends on \"I'm Opus. What should we make?\" The prompt and outputs are in the folder.",
+  "description_zh": "跑了 2 小时，自己从零写了 WebGPU 渲染器，不用 three.js、不用库、不用素材，巨浪凝成教堂、碎片化作飞鸟，结尾打出「I'm Opus. What should we make?」；目录里有提示词和生成结果",
+  "author": "RezAIT00",
+  "url": "https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything",
+  "extra_links": [],
+  "post": "https://x.com/RezAIT00/status/2125766502985224495",
+  "likes": 835,
+  "preview": "assets/gifs/claude-opus-5.6/007.gif",
+  "preview_upstream": "https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.6/main/assets/gifs/007.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2125765212133343232/vid/avc1/1920x1080/64b5NqolGNyUkMqc.mp4?tag=29",
+    "duration_s": 55
+   }
+  ],
+  "added": "2026-11-26",
+  "origin": "community",
+  "via": "fengyiqicoder/awesome-opus-5.6"
+ },
+ {
+  "id": 8,
+  "category": "animation",
+  "title": "The City Stands Up",
+  "title_zh": "The City Stands Up 城市站起来",
+  "description": "One shot, no corrections: a city stands up as a 600 m robot and fights a sea titan. A 66-second 3D film plus a playable fight in one three.js HTML file; prompt and source in the repo.",
+  "description_zh": "一次生成、没让它改：一座城市站起来变成 600 米机器人大战海中巨兽，66 秒 3D 短片外加可玩的格斗，一个 three.js HTML 文件，仓库附提示词",
+  "author": "RezAIT00",
+  "url": "https://github.com/RezAIT00/the-city-stands-up",
+  "extra_links": [],
+  "post": "https://x.com/RezAIT00/status/2125584762710466881",
+  "likes": 270,
+  "preview": "assets/gifs/claude-opus-5.6/008.gif",
+  "preview_upstream": "https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.6/main/assets/gifs/008.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2125583656576053249/vid/avc1/1920x1080/F8jwGaTBrqIf90DE.mp4?tag=29",
+    "duration_s": 66
+   }
+  ],
+  "added": "2026-11-26",
+  "origin": "community",
+  "via": "fengyiqicoder/awesome-opus-5.6"
+ },
+ {
+  "id": 9,
+  "category": "3d",
+  "title": "Pirate ship at sunset",
+  "title_zh": "海盗船日落航行",
+  "description": "A fully interactive 3D scene of a pirate ship sailing at sunset, pure code with no external assets.",
+  "description_zh": "可交互的 3D 海盗船日落航行场景，纯代码、无外部素材",
+  "author": "notjazii",
+  "url": "https://tests.jazii.dev/tests/opus-next-pirate-ship-sunset/index.html",
+  "extra_links": [
+   "全部测试 https://tests.jazii.dev/"
+  ],
+  "post": "https://x.com/notjazii/status/2125249122685129131",
+  "likes": 1577,
+  "preview": "assets/gifs/claude-opus-5.6/009.gif",
+  "preview_upstream": "https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.6/main/assets/gifs/009.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2125248726562439168/vid/avc1/3840x2160/ErqNPbFFBJ9M2W2x.mp4?tag=29",
+    "duration_s": 71.238
+   }
+  ],
+  "added": "2026-11-26",
+  "origin": "community",
+  "via": "fengyiqicoder/awesome-opus-5.6"
+ },
+ {
+  "id": 10,
+  "category": "3d",
+  "title": "Pelican riding a bicycle",
+  "title_zh": "骑自行车的鹈鹕",
+  "description": "The classic pelican-on-a-bike test, built as an animated 3D scene.",
+  "description_zh": "经典的「鹈鹕骑自行车」测试，做成了 3D 动画场景",
+  "author": "notjazii",
+  "url": "https://tests.jazii.dev/tests/opus-next-pelican/index.html",
+  "extra_links": [
+   "全部测试 https://tests.jazii.dev/"
+  ],
+  "post": "https://x.com/notjazii/status/2125235869716287677",
+  "likes": 696,
+  "preview": "assets/gifs/claude-opus-5.6/010.gif",
+  "preview_upstream": "https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.6/main/assets/gifs/010.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2125235207796391936/vid/avc1/3840x2160/0nnMs2DSLw1Lvl_W.mp4?tag=29",
+    "duration_s": 72.283
+   }
+  ],
+  "added": "2026-11-26",
+  "origin": "community",
+  "via": "fengyiqicoder/awesome-opus-5.6"
+ },
+ {
+  "id": 11,
+  "category": "3d",
+  "title": "Cozy first-person meadow",
+  "title_zh": "第一人称温馨草地世界",
+  "description": "A small meadow world you can walk through in first person. The creator calls it the cleanest output he has seen from any model.",
+  "description_zh": "可以第一人称走动的温馨草地小世界，作者说是他见过最干净的模型输出",
+  "author": "notjazii",
+  "url": "https://tests.jazii.dev/tests/opus-next-meadow/index.html",
+  "extra_links": [
+   "全部测试 https://tests.jazii.dev/"
+  ],
+  "post": "https://x.com/notjazii/status/2125583440859037877",
+  "likes": 477,
+  "preview": "assets/gifs/claude-opus-5.6/011.gif",
+  "preview_upstream": "https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.6/main/assets/gifs/011.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2125578835693592576/vid/avc1/3840x2160/mJh55Hxpx48VzUW0.mp4?tag=29",
+    "duration_s": 109.11
+   }
+  ],
+  "added": "2026-11-26",
+  "origin": "community",
+  "via": "fengyiqicoder/awesome-opus-5.6"
+ },
+ {
+  "id": 12,
+  "category": "3d",
+  "title": "3D skeleton watch",
+  "title_zh": "3D 镂空机械表",
+  "description": "A 3D skeleton watch with gears, mainspring and metal finishes, plus an animation that takes every part apart and puts it back together.",
+  "description_zh": "3D 镂空机械表：齿轮、发条、金属质感，整块表拆开再装回去的动画",
+  "author": "lucian__03",
+  "url": "https://claude.ai/artifact/A8T7sa9VFScTfjXCAYBLrA",
+  "extra_links": [],
+  "post": "https://x.com/lucian__03/status/2125364841858953393",
+  "likes": 51,
+  "preview": "assets/gifs/claude-opus-5.6/012.gif",
+  "preview_upstream": "https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.6/main/assets/gifs/012.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2125300830505185281/vid/avc1/1920x1080/lguQMmCIQMKYWZYu.mp4?tag=29",
+    "duration_s": 20.65
+   }
+  ],
+  "added": "2026-11-26",
+  "origin": "community",
+  "via": "fengyiqicoder/awesome-opus-5.6"
+ },
+ {
+  "id": 13,
+  "category": "web",
+  "title": "Inkling — an open-source Grammarly alternative",
+  "title_zh": "Inkling 开源写作助手（Grammarly 替代）",
+  "description": "A Chrome extension built in 57 minutes that underlines mistakes as you type in Gmail, Notion and LinkedIn. About 100 KB of plain JavaScript.",
+  "description_zh": "57 分钟做出的 Chrome 插件：边打字边标出错误，能在 Gmail、Notion、LinkedIn 里用，整个 100KB 纯 JavaScript",
+  "author": "starmexxx",
+  "url": "http://inkling-writer.vercel.app",
+  "extra_links": [
+   "源码 https://github.com/STARMEXXX/inkling"
+  ],
+  "post": "https://x.com/starmexxx/status/2125675394892206086",
+  "likes": 28,
+  "preview": "assets/gifs/claude-opus-5.6/013.gif",
+  "preview_upstream": "https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.6/main/assets/gifs/013.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2125673687135240192/vid/avc1/3744x2160/uzBmuouTF_5GtuEa.mp4?tag=29",
+    "duration_s": 11.8
+   }
+  ],
+  "added": "2026-11-26",
+  "origin": "community",
+  "via": "fengyiqicoder/awesome-opus-5.6"
+ },
+ {
+  "id": 14,
+  "category": "video",
+  "title": "An anime short in pure code",
+  "title_zh": "纯代码做的动漫短片",
+  "description": "",
+  "description_zh": "",
+  "author": "chetaslua",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/chetaslua/status/2125226204764733481",
+  "likes": 3680,
+  "preview": "assets/gifs/claude-opus-5.6/014.gif",
+  "preview_upstream": "https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.6/main/assets/gifs/014.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2125226094496493569/vid/avc1/2048x1152/hN_9uK8xHUeRvbn2.mp4?tag=29",
+    "duration_s": 61.663
+   }
+  ],
+  "added": "2026-11-26",
+  "origin": "community",
+  "via": "fengyiqicoder/awesome-opus-5.6"
+ },
+ {
+  "id": 15,
+  "category": "video",
+  "title": "A video about recursive self-improvement",
+  "title_zh": "让它做一支讲递归自我改进（RSI）的视频",
+  "description": "",
+  "description_zh": "",
+  "author": "fluxxrider",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/fluxxrider/status/2125639426416202093",
+  "likes": 2536,
+  "preview": "assets/gifs/claude-opus-5.6/015.gif",
+  "preview_upstream": "https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.6/main/assets/gifs/015.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2125639267917729792/vid/avc1/1920x1080/n5wXGK25KWCR3C7y.mp4?tag=29",
+    "duration_s": 124
+   }
+  ],
+  "added": "2026-11-26",
+  "origin": "community",
+  "via": "fengyiqicoder/awesome-opus-5.6"
+ },
+ {
+  "id": 16,
+  "category": "video",
+  "title": "Every frame drawn in Python",
+  "title_zh": "每一帧都用 Python 画出来的动画，没用任何图像或视频模型",
+  "description": "",
+  "description_zh": "",
+  "author": "LeeLinAI123",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/LeeLinAI123/status/2125403314221142191",
+  "likes": 2117,
+  "preview": "assets/gifs/claude-opus-5.6/016.gif",
+  "preview_upstream": "https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.6/main/assets/gifs/016.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2125402659230265344/vid/avc1/1920x1038/Ko1Ql782NIiQbK-O.mp4?tag=29",
+    "duration_s": 59.5
+   }
+  ],
+  "added": "2026-11-26",
+  "origin": "community",
+  "via": "fengyiqicoder/awesome-opus-5.6"
+ },
+ {
+  "id": 17,
+  "category": "video",
+  "title": "A fully interactive 3D scene in 17 minutes",
+  "title_zh": "被路由到 Opus 5.6 后要的完全可交互 3D 场景，作者说 17 分钟做完，Opus 5.5 要 47 分钟",
+  "description": "",
+  "description_zh": "",
+  "author": "pr0mptcat",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/pr0mptcat/status/2125301257439170740",
+  "likes": 619,
+  "preview": "assets/gifs/claude-opus-5.6/017.gif",
+  "preview_upstream": "https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.6/main/assets/gifs/017.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2125301145312600064/vid/avc1/1440x1796/heIcuUGu-uSXoajH.mp4?tag=29",
+    "duration_s": 19
+   }
+  ],
+  "added": "2026-11-26",
+  "origin": "community",
+  "via": "fengyiqicoder/awesome-opus-5.6"
+ },
+ {
+  "id": 18,
+  "category": "video",
+  "title": "An FPS in three.js, built in 3 hours",
+  "title_zh": "3 小时生成的 FPS 射击游戏，全是 three.js 代码",
+  "description": "",
+  "description_zh": "",
+  "author": "RezAIT00",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/RezAIT00/status/2125368341002924390",
+  "likes": 403,
+  "preview": "assets/gifs/claude-opus-5.6/018.gif",
+  "preview_upstream": "https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.6/main/assets/gifs/018.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2125367649676713984/vid/avc1/1920x1080/KFHN9eR6VB-L_u26.mp4?tag=29",
+    "duration_s": 71.266
+   }
+  ],
+  "added": "2026-11-26",
+  "origin": "community",
+  "via": "fengyiqicoder/awesome-opus-5.6"
+ },
+ {
+  "id": 19,
+  "category": "video",
+  "title": "A world inside a watch",
+  "title_zh": "表盘里的微观世界：50 分钟生成的无限循环 three.js 场景，无外部素材",
+  "description": "",
+  "description_zh": "",
+  "author": "RezAIT00",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/RezAIT00/status/2125285225769164985",
+  "likes": 343,
+  "preview": "assets/gifs/claude-opus-5.6/019.gif",
+  "preview_upstream": "https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.6/main/assets/gifs/019.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2125284651417645056/vid/avc1/1920x1080/CptKCtvYwaCabajc.mp4?tag=29",
+    "duration_s": 20
+   }
+  ],
+  "added": "2026-11-26",
+  "origin": "community",
+  "via": "fengyiqicoder/awesome-opus-5.6"
+ },
+ {
+  "id": 20,
+  "category": "video",
+  "title": "What is Your Story? — a concept launch film",
+  "title_zh": "《What is Your Story?》：用 Opus 5.6 做的一支「Claude Fable 5.5 发布」概念片",
+  "description": "",
+  "description_zh": "",
+  "author": "JaydenDavisNC",
+  "url": "",
+  "extra_links": [],
+  "post": "https://x.com/JaydenDavisNC/status/2125695643368947902",
+  "likes": 352,
+  "preview": "assets/gifs/claude-opus-5.6/020.gif",
+  "preview_upstream": "https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.6/main/assets/gifs/020.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2125695128283000832/vid/avc1/1920x1080/RXyFNnjcR6ZW6r-_.mp4?tag=29",
+    "duration_s": 51.333
+   }
+  ],
+  "added": "2026-11-26",
+  "origin": "community",
+  "via": "fengyiqicoder/awesome-opus-5.6"
+ },
+ {
+  "id": 22,
+  "category": "web",
+  "title": "Opus 5.6, in tiles",
+  "title_zh": "Opus 5.6, in tiles 瓷砖拼成的 Opus 互动页",
+  "description": "A one-shot fan page about Anthropic and Opus told in tiles (tokens): lay down a word of your own, watch it think, and switch effort levels.",
+  "description_zh": "一次生成的 Opus 5.6 粉丝互动页：用一块块瓷砖（token）讲 Anthropic 和 Opus，能输入自己的词、看它「思考」、切换推理档位",
+  "author": "fluxxrider",
+  "url": "https://opus-56-in-tiles.fluxxrider.chatgpt.site",
+  "extra_links": [],
+  "post": "https://x.com/fluxxrider/status/2125189502700597647",
+  "likes": 25,
+  "preview": "assets/gifs/claude-opus-5.6/022.gif",
+  "preview_upstream": "https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.6/main/assets/gifs/022.gif",
+  "videos": [],
+  "added": "2026-11-26",
+  "origin": "community",
+  "via": "fengyiqicoder/awesome-opus-5.6"
+ },
+ {
+  "id": 23,
+  "category": "3d",
+  "title": "3D excavator simulator",
+  "title_zh": "3D 挖掘机模拟器",
+  "description": "A three.js excavator simulator in one HTML file, one shot with no external models or textures; lighting, shadows and metal look close to real. The Opus 5.5 version from the same prompt is linked for comparison.",
+  "description_zh": "不用外部模型和贴图，一个 HTML 文件一次做出的 three.js 3D 挖掘机模拟器，灯光、阴影、金属质感接近实拍；附同一提示词的 Opus 5.5 版对比",
+  "author": "lucian__03",
+  "url": "https://claude.ai/artifact/VpGSHFyFZDEDAphc8FUMh1",
+  "extra_links": [
+   "Opus 5.5 版 https://claude.ai/artifact/P7VfBxMZSmETtJi58FGTmx"
+  ],
+  "post": "https://x.com/lucian__03/status/2125410894939111807",
+  "likes": 232,
+  "preview": "assets/gifs/claude-opus-5.6/023.gif",
+  "preview_upstream": "https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.6/main/assets/gifs/023.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2125318296396599296/vid/avc1/3840x1850/KruLbFeM1AWwpUtG.mp4?tag=29",
+    "duration_s": 20.6
+   }
+  ],
+  "added": "2026-11-26",
+  "origin": "community",
+  "via": "fengyiqicoder/awesome-opus-5.6"
+ }
+]

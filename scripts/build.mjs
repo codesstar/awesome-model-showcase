@@ -34,7 +34,7 @@ function card(work, lang, prefix, showModel) {
   const url = workUrl(work)
   const name = escapeHtml(title(work, lang))
   const meta = [
-    showModel ? escapeHtml(work.model.name) : '',
+    showModel ? escapeHtml(work.model.name) + (work.model.status === 'unofficial' ? `（⚠️ ${s.unofficial}）` : '') : '',
     `<a href="https://x.com/${work.author}">@${work.author}</a>`,
     work.likes != null ? `♥ ${formatLikes(work.likes)}` : '',
     work.url ? `<a href="${work.post}">${s.video}</a>` : '',
@@ -87,7 +87,7 @@ function readme(lang) {
       const vendorCell = i === 0 ? `**${lang === 'zh' ? vendor.name_zh : vendor.name}**` : ''
       const modelCell = model.works.length ? `[${model.name}](#${model.id.replace(/\./g, '')})` : model.name
       const count = model.works.length || s.collecting
-      out.push(`| ${vendorCell} | ${modelCell} | ${model.released || '—'} | ${count} |`)
+      out.push(`| ${vendorCell} | ${modelCell} | ${model.status === 'unofficial' ? `⚠️ ${s.unofficial}` : model.released || '—'} | ${count} |`)
     })
   }
   out.push('')
@@ -102,6 +102,7 @@ function readme(lang) {
     const planned = vendor.models.filter(m => !m.works.length)
     for (const model of vendor.models.filter(m => m.works.length)) {
       out.push(`<a id="${model.id.replace(/\./g, '')}"></a>`, '', `### ${s.modelHeading(model, model.works.length)}`, '')
+      if (model.status === 'unofficial') out.push(`> ${s.unofficialNote(model.name)}`, '')
       out.push(grid([...model.works].sort(byLikes).slice(0, 6), lang, ''), '')
       out.push(`<p align="center"><b><a href="${modelPagePath(vendor, model, lang)}">${s.viewAll(model.works.length)}</a></b></p>`, '')
     }
@@ -123,6 +124,7 @@ function modelPage(vendor, model, lang) {
   const out = []
   out.push('<div align="center">', '', `<h1>${model.name}</h1>`, '', `<h3>${lang === 'zh' ? vendor.name_zh : vendor.name}</h3>`, '', `<p>${s.modelHeading(model, works.length)}</p>`, '', '</div>', '')
   out.push(`[${s.backHome}](../../${readmeName(lang)})`, '')
+  if (model.status === 'unofficial') out.push(`> ${s.unofficialNote(model.name)}`, '')
   out.push(groups.map(([c, list]) => `[${s.categories[c]}](#${c}) ${list.length}`).join(' · '), '')
   for (const [c, list] of groups) out.push(`<a id="${c}"></a>`, '', `## ${s.categories[c]}`, '', grid(list, lang, '../../'), '')
   return out.join('\n')

@@ -36,7 +36,7 @@ current.push(`<h1>📑 ${s.index}</h1>`)
 current.push('<table><thead><tr>' + [s.vendor, s.model, s.released, s.works].map(h => `<th background-color="light-gray">${h}</th>`).join('') + '</tr></thead><tbody>')
 for (const vendor of catalog.vendors) {
   for (const model of vendor.models) {
-    current.push(`<tr><td>${x(vendor.name_zh)}</td><td>${x(model.name)}</td><td>${model.released || '—'}</td><td>${model.works.length || s.collecting}</td></tr>`)
+    current.push(`<tr><td>${x(vendor.name_zh)}</td><td>${x(model.name)}</td><td>${model.status === 'unofficial' ? `⚠️ ${s.unofficial}` : model.released || '—'}</td><td>${model.works.length || s.collecting}</td></tr>`)
   }
 }
 current.push('</tbody></table>')
@@ -47,7 +47,9 @@ for (const vendor of catalog.vendors) {
   const planned = vendor.models.filter(m => !m.works.length)
   for (const model of vendor.models.filter(m => m.works.length)) {
     const works = [...model.works].sort(byLikes)
-    current.push(`<h2>${x(s.modelHeading(model, works.length))}</h2>`, `<h3>🔥 ${s.popular}</h3>`)
+    current.push(`<h2>${x(s.modelHeading(model, works.length))}</h2>`)
+    if (model.status === 'unofficial') current.push(`<callout emoji="⚠️" background-color="light-yellow" border-color="yellow"><p>${x(s.unofficialNote(model.name).replace(/^⚠️ /, ''))}</p></callout>`)
+    current.push(`<h3>🔥 ${s.popular}</h3>`)
     for (let i = 0; i < 6; i += 3) {
       const row = works.slice(i, i + 3)
       if (!row.length) break
