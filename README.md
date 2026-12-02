@@ -35,19 +35,19 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://hackertube.org/"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/001.gif" width="100%" alt="HackerTube"></a><br>
+<a href="https://hackertube.org/"><img src="assets/gifs/claude-opus-5.5/001.gif" width="100%" alt="HackerTube"></a><br>
 <b><a href="https://hackertube.org/">HackerTube</a></b><br>
 <sub>Claude Opus 5.5 · <a href="https://x.com/karpathy">@karpathy</a> · ♥ 52.9k · <a href="https://x.com/karpathy/status/2116957135661945283">▶ video</a></sub><br>
 <sub>A video site built from 43M Hacker News comments over 20 years, filtered down to 6,454 videos people keep recommending. No login; the creator says it took about 2 hours with Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/claudeai/status/2119899459761131615"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-fable-5.2/main/assets/gifs/061.gif" width="100%" alt="Anthropic: pre-release projects"></a><br>
+<a href="https://x.com/claudeai/status/2119899459761131615"><img src="assets/gifs/claude-fable-5.2/061.gif" width="100%" alt="Anthropic: pre-release projects"></a><br>
 <b><a href="https://x.com/claudeai/status/2119899459761131615">Anthropic: pre-release projects</a></b><br>
 <sub>Claude Fable 5.2 · <a href="https://x.com/claudeai">@claudeai</a> · ♥ 43k</sub><br>
 <sub>What Fable 5.2 and Mythos 5.2 built across fields during testing.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://karpathy.ai/usaciv/"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/002.gif" width="100%" alt="usaciv: the United States as a strategy game"></a><br>
+<a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/claude-opus-5.5/002.gif" width="100%" alt="usaciv: the United States as a strategy game"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv: the United States as a strategy game</a></b><br>
 <sub>Claude Opus 5.5 · <a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.4k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ video</a></sub><br>
 <sub>A Civilization-style map of the US filled with real data. Opus 5.5 pulled and reconciled 31 public sources (Census, BEA, BLS, NOAA, FAA and more) onto one 25 km hex grid over 7 hours and 45K lines of code.</sub>
@@ -55,19 +55,19 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/DilumSanjaya/status/2106426962738880879"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/125.gif" width="100%" alt="Warehouse software that plays like a strategy game"></a><br>
+<a href="https://x.com/DilumSanjaya/status/2106426962738880879"><img src="assets/gifs/claude-opus-5.5/125.gif" width="100%" alt="Warehouse software that plays like a strategy game"></a><br>
 <b><a href="https://x.com/DilumSanjaya/status/2106426962738880879">Warehouse software that plays like a strategy game</a></b><br>
 <sub>Claude Opus 5.5 · <a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 25.4k</sub><br>
 <sub></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/AIMind_Ai/status/2107435499686154557"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/126.gif" width="100%" alt="A cow that runs on its udder"></a><br>
+<a href="https://x.com/AIMind_Ai/status/2107435499686154557"><img src="assets/gifs/claude-opus-5.5/126.gif" width="100%" alt="A cow that runs on its udder"></a><br>
 <b><a href="https://x.com/AIMind_Ai/status/2107435499686154557">A cow that runs on its udder</a></b><br>
 <sub>Claude Opus 5.5 · <a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · ♥ 24.6k</sub><br>
 <sub></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://starrynightrider.com"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-fable-5.2/main/assets/gifs/173.gif" width="100%" alt="Starry Nightrider"></a><br>
+<a href="https://starrynightrider.com"><img src="assets/gifs/claude-fable-5.2/173.gif" width="100%" alt="Starry Nightrider"></a><br>
 <b><a href="https://starrynightrider.com">Starry Nightrider</a></b><br>
 <sub>Claude Fable 5.2 · <a href="https://x.com/ebbyamir">@ebbyamir</a> · ♥ 17.9k · <a href="https://x.com/ebbyamir/status/2120284261089673376">▶ video</a></sub><br>
 <sub>Van Gogh riding through his Starry Night, as a game.</sub>
@@ -82,19 +82,19 @@ Works added in the last 3 days, sorted by likes.
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://hackertube.org/"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/001.gif" width="100%" alt="HackerTube"></a><br>
+<a href="https://hackertube.org/"><img src="assets/gifs/claude-opus-5.5/001.gif" width="100%" alt="HackerTube"></a><br>
 <b><a href="https://hackertube.org/">HackerTube</a></b><br>
 <sub>Claude Opus 5.5 · <a href="https://x.com/karpathy">@karpathy</a> · ♥ 52.9k · <a href="https://x.com/karpathy/status/2116957135661945283">▶ video</a></sub><br>
 <sub>A video site built from 43M Hacker News comments over 20 years, filtered down to 6,454 videos people keep recommending. No login; the creator says it took about 2 hours with Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://karpathy.ai/usaciv/"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/002.gif" width="100%" alt="usaciv: the United States as a strategy game"></a><br>
+<a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/claude-opus-5.5/002.gif" width="100%" alt="usaciv: the United States as a strategy game"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv: the United States as a strategy game</a></b><br>
 <sub>Claude Opus 5.5 · <a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.4k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ video</a></sub><br>
 <sub>A Civilization-style map of the US filled with real data. Opus 5.5 pulled and reconciled 31 public sources (Census, BEA, BLS, NOAA, FAA and more) onto one 25 km hex grid over 7 hours and 45K lines of code.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/DilumSanjaya/status/2106426962738880879"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/125.gif" width="100%" alt="Warehouse software that plays like a strategy game"></a><br>
+<a href="https://x.com/DilumSanjaya/status/2106426962738880879"><img src="assets/gifs/claude-opus-5.5/125.gif" width="100%" alt="Warehouse software that plays like a strategy game"></a><br>
 <b><a href="https://x.com/DilumSanjaya/status/2106426962738880879">Warehouse software that plays like a strategy game</a></b><br>
 <sub>Claude Opus 5.5 · <a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 25.4k</sub><br>
 <sub></sub>
@@ -102,19 +102,19 @@ Works added in the last 3 days, sorted by likes.
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/AIMind_Ai/status/2107435499686154557"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/126.gif" width="100%" alt="A cow that runs on its udder"></a><br>
+<a href="https://x.com/AIMind_Ai/status/2107435499686154557"><img src="assets/gifs/claude-opus-5.5/126.gif" width="100%" alt="A cow that runs on its udder"></a><br>
 <b><a href="https://x.com/AIMind_Ai/status/2107435499686154557">A cow that runs on its udder</a></b><br>
 <sub>Claude Opus 5.5 · <a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · ♥ 24.6k</sub><br>
 <sub></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/stephanlivera/status/2103315922098470926"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/127.gif" width="100%" alt="A 15-second motion-design showreel from one prompt"></a><br>
+<a href="https://x.com/stephanlivera/status/2103315922098470926"><img src="assets/gifs/claude-opus-5.5/127.gif" width="100%" alt="A 15-second motion-design showreel from one prompt"></a><br>
 <b><a href="https://x.com/stephanlivera/status/2103315922098470926">A 15-second motion-design showreel from one prompt</a></b><br>
 <sub>Claude Opus 5.5 · <a href="https://x.com/stephanlivera">@stephanlivera</a> · ♥ 17.2k</sub><br>
 <sub></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://littleprince.dev/"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/003.gif" width="100%" alt="The Little Prince: Across the Stars"></a><br>
+<a href="https://littleprince.dev/"><img src="assets/gifs/claude-opus-5.5/003.gif" width="100%" alt="The Little Prince: Across the Stars"></a><br>
 <b><a href="https://littleprince.dev/">The Little Prince: Across the Stars</a></b><br>
 <sub>Claude Opus 5.5 · <a href="https://x.com/Saccc_c">@Saccc_c</a> · ♥ 17.2k · <a href="https://x.com/Saccc_c/status/2109962425512734739">▶ video</a></sub><br>
 <sub>A 3D story game that turns every planet in The Little Prince into an explorable scene. Built over 16 days with Opus 5.5, Tripo and Blender.</sub>
@@ -133,19 +133,19 @@ Works added in the last 3 days, sorted by likes.
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/claudeai/status/2119899459761131615"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-fable-5.2/main/assets/gifs/061.gif" width="100%" alt="Anthropic: pre-release projects"></a><br>
+<a href="https://x.com/claudeai/status/2119899459761131615"><img src="assets/gifs/claude-fable-5.2/061.gif" width="100%" alt="Anthropic: pre-release projects"></a><br>
 <b><a href="https://x.com/claudeai/status/2119899459761131615">Anthropic: pre-release projects</a></b><br>
 <sub><a href="https://x.com/claudeai">@claudeai</a> · ♥ 43k</sub><br>
 <sub>What Fable 5.2 and Mythos 5.2 built across fields during testing.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://starrynightrider.com"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-fable-5.2/main/assets/gifs/173.gif" width="100%" alt="Starry Nightrider"></a><br>
+<a href="https://starrynightrider.com"><img src="assets/gifs/claude-fable-5.2/173.gif" width="100%" alt="Starry Nightrider"></a><br>
 <b><a href="https://starrynightrider.com">Starry Nightrider</a></b><br>
 <sub><a href="https://x.com/ebbyamir">@ebbyamir</a> · ♥ 17.9k · <a href="https://x.com/ebbyamir/status/2120284261089673376">▶ video</a></sub><br>
 <sub>Van Gogh riding through his Starry Night, as a game.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-fable-5.2/main/assets/gifs/001.gif" width="100%" alt="Saltline — first-person shooter"></a><br>
+<a href="https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp"><img src="assets/gifs/claude-fable-5.2/001.gif" width="100%" alt="Saltline — first-person shooter"></a><br>
 <b><a href="https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp">Saltline — first-person shooter</a></b><br>
 <sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 15k · <a href="https://x.com/felixrieseberg/status/2119925633564463609">▶ video</a></sub><br>
 <sub>By an Anthropic engineer. One-shot prompts, no human feedback, 8 hours, ~$550. Models, sounds and textures all generated in code.</sub>
@@ -153,19 +153,19 @@ Works added in the last 3 days, sorted by likes.
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/anxuanng/status/2120088745139638375"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-fable-5.2/main/assets/gifs/151.gif" width="100%" alt="A 3D film explaining Zeno's paradox"></a><br>
+<a href="https://x.com/anxuanng/status/2120088745139638375"><img src="assets/gifs/claude-fable-5.2/151.gif" width="100%" alt="A 3D film explaining Zeno's paradox"></a><br>
 <b><a href="https://x.com/anxuanng/status/2120088745139638375">A 3D film explaining Zeno's paradox</a></b><br>
 <sub><a href="https://x.com/anxuanng">@anxuanng</a> · ♥ 9.9k</sub><br>
 <sub></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/imjustnewatai/status/2120383964686729410"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-fable-5.2/main/assets/gifs/152.gif" width="100%" alt="A symphony shaped like a training run"></a><br>
+<a href="https://x.com/imjustnewatai/status/2120383964686729410"><img src="assets/gifs/claude-fable-5.2/152.gif" width="100%" alt="A symphony shaped like a training run"></a><br>
 <b><a href="https://x.com/imjustnewatai/status/2120383964686729410">A symphony shaped like a training run</a></b><br>
 <sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 9.6k</sub><br>
 <sub></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://viktorkav.com.br/apoio/uno-com-escada/fable/"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-fable-5.2/main/assets/gifs/329.gif" width="100%" alt="Uno com Escada: a Fiat Uno with a ladder on a race circuit"></a><br>
+<a href="https://viktorkav.com.br/apoio/uno-com-escada/fable/"><img src="assets/gifs/claude-fable-5.2/329.gif" width="100%" alt="Uno com Escada: a Fiat Uno with a ladder on a race circuit"></a><br>
 <b><a href="https://viktorkav.com.br/apoio/uno-com-escada/fable/">Uno com Escada: a Fiat Uno with a ladder on a race circuit</a></b><br>
 <sub><a href="https://x.com/ViktorKav">@ViktorKav</a> · ♥ 9.1k · <a href="https://x.com/ViktorKav/status/2122647483281015155">▶ video</a></sub><br>
 <sub>Drive a 1996 Uno Mille with a ladder on the roof around a circuit. One 603 KB HTML file with no engine, 3D library or textures; the car, forest, sky and engine sound all come from code.</sub>
@@ -183,19 +183,19 @@ Works added in the last 3 days, sorted by likes.
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://hackertube.org/"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/001.gif" width="100%" alt="HackerTube"></a><br>
+<a href="https://hackertube.org/"><img src="assets/gifs/claude-opus-5.5/001.gif" width="100%" alt="HackerTube"></a><br>
 <b><a href="https://hackertube.org/">HackerTube</a></b><br>
 <sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 52.9k · <a href="https://x.com/karpathy/status/2116957135661945283">▶ video</a></sub><br>
 <sub>A video site built from 43M Hacker News comments over 20 years, filtered down to 6,454 videos people keep recommending. No login; the creator says it took about 2 hours with Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://karpathy.ai/usaciv/"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/002.gif" width="100%" alt="usaciv: the United States as a strategy game"></a><br>
+<a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/claude-opus-5.5/002.gif" width="100%" alt="usaciv: the United States as a strategy game"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv: the United States as a strategy game</a></b><br>
 <sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.4k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ video</a></sub><br>
 <sub>A Civilization-style map of the US filled with real data. Opus 5.5 pulled and reconciled 31 public sources (Census, BEA, BLS, NOAA, FAA and more) onto one 25 km hex grid over 7 hours and 45K lines of code.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/DilumSanjaya/status/2106426962738880879"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/125.gif" width="100%" alt="Warehouse software that plays like a strategy game"></a><br>
+<a href="https://x.com/DilumSanjaya/status/2106426962738880879"><img src="assets/gifs/claude-opus-5.5/125.gif" width="100%" alt="Warehouse software that plays like a strategy game"></a><br>
 <b><a href="https://x.com/DilumSanjaya/status/2106426962738880879">Warehouse software that plays like a strategy game</a></b><br>
 <sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 25.4k</sub><br>
 <sub></sub>
@@ -203,19 +203,19 @@ Works added in the last 3 days, sorted by likes.
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/AIMind_Ai/status/2107435499686154557"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/126.gif" width="100%" alt="A cow that runs on its udder"></a><br>
+<a href="https://x.com/AIMind_Ai/status/2107435499686154557"><img src="assets/gifs/claude-opus-5.5/126.gif" width="100%" alt="A cow that runs on its udder"></a><br>
 <b><a href="https://x.com/AIMind_Ai/status/2107435499686154557">A cow that runs on its udder</a></b><br>
 <sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · ♥ 24.6k</sub><br>
 <sub></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/stephanlivera/status/2103315922098470926"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/127.gif" width="100%" alt="A 15-second motion-design showreel from one prompt"></a><br>
+<a href="https://x.com/stephanlivera/status/2103315922098470926"><img src="assets/gifs/claude-opus-5.5/127.gif" width="100%" alt="A 15-second motion-design showreel from one prompt"></a><br>
 <b><a href="https://x.com/stephanlivera/status/2103315922098470926">A 15-second motion-design showreel from one prompt</a></b><br>
 <sub><a href="https://x.com/stephanlivera">@stephanlivera</a> · ♥ 17.2k</sub><br>
 <sub></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://littleprince.dev/"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/003.gif" width="100%" alt="The Little Prince: Across the Stars"></a><br>
+<a href="https://littleprince.dev/"><img src="assets/gifs/claude-opus-5.5/003.gif" width="100%" alt="The Little Prince: Across the Stars"></a><br>
 <b><a href="https://littleprince.dev/">The Little Prince: Across the Stars</a></b><br>
 <sub><a href="https://x.com/Saccc_c">@Saccc_c</a> · ♥ 17.2k · <a href="https://x.com/Saccc_c/status/2109962425512734739">▶ video</a></sub><br>
 <sub>A 3D story game that turns every planet in The Little Prince into an explorable scene. Built over 16 days with Opus 5.5, Tripo and Blender.</sub>

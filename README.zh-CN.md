@@ -35,19 +35,19 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://hackertube.org/"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/001.gif" width="100%" alt="HackerTube 用 HN 评论筛出的视频站"></a><br>
+<a href="https://hackertube.org/"><img src="assets/gifs/claude-opus-5.5/001.gif" width="100%" alt="HackerTube 用 HN 评论筛出的视频站"></a><br>
 <b><a href="https://hackertube.org/">HackerTube 用 HN 评论筛出的视频站</a></b><br>
 <sub>Claude Opus 5.5 · <a href="https://x.com/karpathy">@karpathy</a> · ♥ 52.9k · <a href="https://x.com/karpathy/status/2116957135661945283">▶ 视频</a></sub><br>
 <sub>把 HN 20 年里 4,300 万条评论过滤成 6,454 个反复被推荐的视频，做成不用登录的视频站；作者说用 Opus 5.5 花了约 2 小时。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/claudeai/status/2119899459761131615"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-fable-5.2/main/assets/gifs/061.gif" width="100%" alt="官方：预发布测试期间的各领域项目合集"></a><br>
+<a href="https://x.com/claudeai/status/2119899459761131615"><img src="assets/gifs/claude-fable-5.2/061.gif" width="100%" alt="官方：预发布测试期间的各领域项目合集"></a><br>
 <b><a href="https://x.com/claudeai/status/2119899459761131615">官方：预发布测试期间的各领域项目合集</a></b><br>
 <sub>Claude Fable 5.2 · <a href="https://x.com/claudeai">@claudeai</a> · ♥ 43k</sub><br>
 <sub>What Fable 5.2 and Mythos 5.2 built across fields during testing.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://karpathy.ai/usaciv/"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/002.gif" width="100%" alt="usaciv 用真实数据做的美国文明地图"></a><br>
+<a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/claude-opus-5.5/002.gif" width="100%" alt="usaciv 用真实数据做的美国文明地图"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv 用真实数据做的美国文明地图</a></b><br>
 <sub>Claude Opus 5.5 · <a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.4k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 视频</a></sub><br>
 <sub>把美国做成《文明》式策略地图：Opus 5.5 下载并整理了人口普查、GDP、就业、电厂、港口等 31 个公开数据源，统一到 25 公里六边形网格上，跑了 7 小时、写了 4.5 万行代码</sub>
@@ -55,19 +55,19 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/DilumSanjaya/status/2106426962738880879"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/125.gif" width="100%" alt="像玩策略游戏一样管理仓库的工业软件界面"></a><br>
+<a href="https://x.com/DilumSanjaya/status/2106426962738880879"><img src="assets/gifs/claude-opus-5.5/125.gif" width="100%" alt="像玩策略游戏一样管理仓库的工业软件界面"></a><br>
 <b><a href="https://x.com/DilumSanjaya/status/2106426962738880879">像玩策略游戏一样管理仓库的工业软件界面</a></b><br>
 <sub>Claude Opus 5.5 · <a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 25.4k</sub><br>
 <sub></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/AIMind_Ai/status/2107435499686154557"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/126.gif" width="100%" alt="一头用乳房跑步的奶牛"></a><br>
+<a href="https://x.com/AIMind_Ai/status/2107435499686154557"><img src="assets/gifs/claude-opus-5.5/126.gif" width="100%" alt="一头用乳房跑步的奶牛"></a><br>
 <b><a href="https://x.com/AIMind_Ai/status/2107435499686154557">一头用乳房跑步的奶牛</a></b><br>
 <sub>Claude Opus 5.5 · <a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · ♥ 24.6k</sub><br>
 <sub></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://starrynightrider.com"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-fable-5.2/main/assets/gifs/173.gif" width="100%" alt="Starry Nightrider 星夜骑行"></a><br>
+<a href="https://starrynightrider.com"><img src="assets/gifs/claude-fable-5.2/173.gif" width="100%" alt="Starry Nightrider 星夜骑行"></a><br>
 <b><a href="https://starrynightrider.com">Starry Nightrider 星夜骑行</a></b><br>
 <sub>Claude Fable 5.2 · <a href="https://x.com/ebbyamir">@ebbyamir</a> · ♥ 17.9k · <a href="https://x.com/ebbyamir/status/2120284261089673376">▶ 视频</a></sub><br>
 <sub>梵高骑车穿过他的《星夜》</sub>
@@ -82,19 +82,19 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://hackertube.org/"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/001.gif" width="100%" alt="HackerTube 用 HN 评论筛出的视频站"></a><br>
+<a href="https://hackertube.org/"><img src="assets/gifs/claude-opus-5.5/001.gif" width="100%" alt="HackerTube 用 HN 评论筛出的视频站"></a><br>
 <b><a href="https://hackertube.org/">HackerTube 用 HN 评论筛出的视频站</a></b><br>
 <sub>Claude Opus 5.5 · <a href="https://x.com/karpathy">@karpathy</a> · ♥ 52.9k · <a href="https://x.com/karpathy/status/2116957135661945283">▶ 视频</a></sub><br>
 <sub>把 HN 20 年里 4,300 万条评论过滤成 6,454 个反复被推荐的视频，做成不用登录的视频站；作者说用 Opus 5.5 花了约 2 小时。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://karpathy.ai/usaciv/"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/002.gif" width="100%" alt="usaciv 用真实数据做的美国文明地图"></a><br>
+<a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/claude-opus-5.5/002.gif" width="100%" alt="usaciv 用真实数据做的美国文明地图"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv 用真实数据做的美国文明地图</a></b><br>
 <sub>Claude Opus 5.5 · <a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.4k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 视频</a></sub><br>
 <sub>把美国做成《文明》式策略地图：Opus 5.5 下载并整理了人口普查、GDP、就业、电厂、港口等 31 个公开数据源，统一到 25 公里六边形网格上，跑了 7 小时、写了 4.5 万行代码</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/DilumSanjaya/status/2106426962738880879"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/125.gif" width="100%" alt="像玩策略游戏一样管理仓库的工业软件界面"></a><br>
+<a href="https://x.com/DilumSanjaya/status/2106426962738880879"><img src="assets/gifs/claude-opus-5.5/125.gif" width="100%" alt="像玩策略游戏一样管理仓库的工业软件界面"></a><br>
 <b><a href="https://x.com/DilumSanjaya/status/2106426962738880879">像玩策略游戏一样管理仓库的工业软件界面</a></b><br>
 <sub>Claude Opus 5.5 · <a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 25.4k</sub><br>
 <sub></sub>
@@ -102,19 +102,19 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/AIMind_Ai/status/2107435499686154557"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/126.gif" width="100%" alt="一头用乳房跑步的奶牛"></a><br>
+<a href="https://x.com/AIMind_Ai/status/2107435499686154557"><img src="assets/gifs/claude-opus-5.5/126.gif" width="100%" alt="一头用乳房跑步的奶牛"></a><br>
 <b><a href="https://x.com/AIMind_Ai/status/2107435499686154557">一头用乳房跑步的奶牛</a></b><br>
 <sub>Claude Opus 5.5 · <a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · ♥ 24.6k</sub><br>
 <sub></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/stephanlivera/status/2103315922098470926"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/127.gif" width="100%" alt="一句话让它做 15 秒动效简历作品集"></a><br>
+<a href="https://x.com/stephanlivera/status/2103315922098470926"><img src="assets/gifs/claude-opus-5.5/127.gif" width="100%" alt="一句话让它做 15 秒动效简历作品集"></a><br>
 <b><a href="https://x.com/stephanlivera/status/2103315922098470926">一句话让它做 15 秒动效简历作品集</a></b><br>
 <sub>Claude Opus 5.5 · <a href="https://x.com/stephanlivera">@stephanlivera</a> · ♥ 17.2k</sub><br>
 <sub></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://littleprince.dev/"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/003.gif" width="100%" alt="The Little Prince: Across the Stars 小王子 3D 剧情游戏"></a><br>
+<a href="https://littleprince.dev/"><img src="assets/gifs/claude-opus-5.5/003.gif" width="100%" alt="The Little Prince: Across the Stars 小王子 3D 剧情游戏"></a><br>
 <b><a href="https://littleprince.dev/">The Little Prince: Across the Stars 小王子 3D 剧情游戏</a></b><br>
 <sub>Claude Opus 5.5 · <a href="https://x.com/Saccc_c">@Saccc_c</a> · ♥ 17.2k · <a href="https://x.com/Saccc_c/status/2109962425512734739">▶ 视频</a></sub><br>
 <sub>花了 16 天，用 Opus 5.5 配合 Tripo 和 Blender，把《小王子》里的每颗星球做成可以探索的 3D 场景，串成一个剧情游戏</sub>
@@ -133,19 +133,19 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/claudeai/status/2119899459761131615"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-fable-5.2/main/assets/gifs/061.gif" width="100%" alt="官方：预发布测试期间的各领域项目合集"></a><br>
+<a href="https://x.com/claudeai/status/2119899459761131615"><img src="assets/gifs/claude-fable-5.2/061.gif" width="100%" alt="官方：预发布测试期间的各领域项目合集"></a><br>
 <b><a href="https://x.com/claudeai/status/2119899459761131615">官方：预发布测试期间的各领域项目合集</a></b><br>
 <sub><a href="https://x.com/claudeai">@claudeai</a> · ♥ 43k</sub><br>
 <sub>What Fable 5.2 and Mythos 5.2 built across fields during testing.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://starrynightrider.com"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-fable-5.2/main/assets/gifs/173.gif" width="100%" alt="Starry Nightrider 星夜骑行"></a><br>
+<a href="https://starrynightrider.com"><img src="assets/gifs/claude-fable-5.2/173.gif" width="100%" alt="Starry Nightrider 星夜骑行"></a><br>
 <b><a href="https://starrynightrider.com">Starry Nightrider 星夜骑行</a></b><br>
 <sub><a href="https://x.com/ebbyamir">@ebbyamir</a> · ♥ 17.9k · <a href="https://x.com/ebbyamir/status/2120284261089673376">▶ 视频</a></sub><br>
 <sub>梵高骑车穿过他的《星夜》</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-fable-5.2/main/assets/gifs/001.gif" width="100%" alt="Saltline 第一人称射击"></a><br>
+<a href="https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp"><img src="assets/gifs/claude-fable-5.2/001.gif" width="100%" alt="Saltline 第一人称射击"></a><br>
 <b><a href="https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp">Saltline 第一人称射击</a></b><br>
 <sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 15k · <a href="https://x.com/felixrieseberg/status/2119925633564463609">▶ 视频</a></sub><br>
 <sub>Anthropic 工程师；一次性提示、无人工反馈跑 8 小时，约 $550；模型、音效、贴图全部代码生成</sub>
@@ -153,19 +153,19 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/anxuanng/status/2120088745139638375"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-fable-5.2/main/assets/gifs/151.gif" width="100%" alt="用 3D 短片讲芝诺悖论：手指为什么永远碰不到"></a><br>
+<a href="https://x.com/anxuanng/status/2120088745139638375"><img src="assets/gifs/claude-fable-5.2/151.gif" width="100%" alt="用 3D 短片讲芝诺悖论：手指为什么永远碰不到"></a><br>
 <b><a href="https://x.com/anxuanng/status/2120088745139638375">用 3D 短片讲芝诺悖论：手指为什么永远碰不到</a></b><br>
 <sub><a href="https://x.com/anxuanng">@anxuanng</a> · ♥ 9.9k</sub><br>
 <sub></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/imjustnewatai/status/2120383964686729410"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-fable-5.2/main/assets/gifs/152.gif" width="100%" alt="发明新曲式：一首形状像训练过程的交响曲"></a><br>
+<a href="https://x.com/imjustnewatai/status/2120383964686729410"><img src="assets/gifs/claude-fable-5.2/152.gif" width="100%" alt="发明新曲式：一首形状像训练过程的交响曲"></a><br>
 <b><a href="https://x.com/imjustnewatai/status/2120383964686729410">发明新曲式：一首形状像训练过程的交响曲</a></b><br>
 <sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 9.6k</sub><br>
 <sub></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://viktorkav.com.br/apoio/uno-com-escada/fable/"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-fable-5.2/main/assets/gifs/329.gif" width="100%" alt="Uno com Escada 车顶绑梯子的菲亚特 Uno 赛道"></a><br>
+<a href="https://viktorkav.com.br/apoio/uno-com-escada/fable/"><img src="assets/gifs/claude-fable-5.2/329.gif" width="100%" alt="Uno com Escada 车顶绑梯子的菲亚特 Uno 赛道"></a><br>
 <b><a href="https://viktorkav.com.br/apoio/uno-com-escada/fable/">Uno com Escada 车顶绑梯子的菲亚特 Uno 赛道</a></b><br>
 <sub><a href="https://x.com/ViktorKav">@ViktorKav</a> · ♥ 9.1k · <a href="https://x.com/ViktorKav/status/2122647483281015155">▶ 视频</a></sub><br>
 <sub>开着车顶绑梯子的 96 款 Uno Mille 跑赛道；一个 603 KB 的 HTML，没用引擎、3D 库和贴图，车、树林、天空和 1.0 发动机的声音全由代码生成</sub>
@@ -183,19 +183,19 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://hackertube.org/"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/001.gif" width="100%" alt="HackerTube 用 HN 评论筛出的视频站"></a><br>
+<a href="https://hackertube.org/"><img src="assets/gifs/claude-opus-5.5/001.gif" width="100%" alt="HackerTube 用 HN 评论筛出的视频站"></a><br>
 <b><a href="https://hackertube.org/">HackerTube 用 HN 评论筛出的视频站</a></b><br>
 <sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 52.9k · <a href="https://x.com/karpathy/status/2116957135661945283">▶ 视频</a></sub><br>
 <sub>把 HN 20 年里 4,300 万条评论过滤成 6,454 个反复被推荐的视频，做成不用登录的视频站；作者说用 Opus 5.5 花了约 2 小时。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://karpathy.ai/usaciv/"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/002.gif" width="100%" alt="usaciv 用真实数据做的美国文明地图"></a><br>
+<a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/claude-opus-5.5/002.gif" width="100%" alt="usaciv 用真实数据做的美国文明地图"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv 用真实数据做的美国文明地图</a></b><br>
 <sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.4k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 视频</a></sub><br>
 <sub>把美国做成《文明》式策略地图：Opus 5.5 下载并整理了人口普查、GDP、就业、电厂、港口等 31 个公开数据源，统一到 25 公里六边形网格上，跑了 7 小时、写了 4.5 万行代码</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/DilumSanjaya/status/2106426962738880879"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/125.gif" width="100%" alt="像玩策略游戏一样管理仓库的工业软件界面"></a><br>
+<a href="https://x.com/DilumSanjaya/status/2106426962738880879"><img src="assets/gifs/claude-opus-5.5/125.gif" width="100%" alt="像玩策略游戏一样管理仓库的工业软件界面"></a><br>
 <b><a href="https://x.com/DilumSanjaya/status/2106426962738880879">像玩策略游戏一样管理仓库的工业软件界面</a></b><br>
 <sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 25.4k</sub><br>
 <sub></sub>
@@ -203,19 +203,19 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/AIMind_Ai/status/2107435499686154557"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/126.gif" width="100%" alt="一头用乳房跑步的奶牛"></a><br>
+<a href="https://x.com/AIMind_Ai/status/2107435499686154557"><img src="assets/gifs/claude-opus-5.5/126.gif" width="100%" alt="一头用乳房跑步的奶牛"></a><br>
 <b><a href="https://x.com/AIMind_Ai/status/2107435499686154557">一头用乳房跑步的奶牛</a></b><br>
 <sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · ♥ 24.6k</sub><br>
 <sub></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/stephanlivera/status/2103315922098470926"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/127.gif" width="100%" alt="一句话让它做 15 秒动效简历作品集"></a><br>
+<a href="https://x.com/stephanlivera/status/2103315922098470926"><img src="assets/gifs/claude-opus-5.5/127.gif" width="100%" alt="一句话让它做 15 秒动效简历作品集"></a><br>
 <b><a href="https://x.com/stephanlivera/status/2103315922098470926">一句话让它做 15 秒动效简历作品集</a></b><br>
 <sub><a href="https://x.com/stephanlivera">@stephanlivera</a> · ♥ 17.2k</sub><br>
 <sub></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://littleprince.dev/"><img src="https://raw.githubusercontent.com/fengyiqicoder/awesome-opus-5.5/main/assets/gifs/003.gif" width="100%" alt="The Little Prince: Across the Stars 小王子 3D 剧情游戏"></a><br>
+<a href="https://littleprince.dev/"><img src="assets/gifs/claude-opus-5.5/003.gif" width="100%" alt="The Little Prince: Across the Stars 小王子 3D 剧情游戏"></a><br>
 <b><a href="https://littleprince.dev/">The Little Prince: Across the Stars 小王子 3D 剧情游戏</a></b><br>
 <sub><a href="https://x.com/Saccc_c">@Saccc_c</a> · ♥ 17.2k · <a href="https://x.com/Saccc_c/status/2109962425512734739">▶ 视频</a></sub><br>
 <sub>花了 16 天，用 Opus 5.5 配合 Tripo 和 Blender，把《小王子》里的每颗星球做成可以探索的 3D 场景，串成一个剧情游戏</sub>
