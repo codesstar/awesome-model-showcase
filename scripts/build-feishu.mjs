@@ -23,6 +23,8 @@ const rawBase = `https://raw.githubusercontent.com/${site.repo}/${site.branch}/`
 
 // Feishu fetches images by URL, so a preview needs a public address: our own repo once it's public, the upstream copy until then.
 const previewUrl = work => (site.public && work.preview ? rawBase + work.preview : work.preview_upstream)
+// Local GIFs are uploaded straight from the repo (lark-cli runs from ROOT), so Feishu never has to reach GitHub.
+const localPreview = work => work.preview && !/^https?:/.test(work.preview)
 const x = escapeHtml
 
 // Content is collected as parts, then packed into as few lark-cli calls as possible.
@@ -54,7 +56,7 @@ for (const vendor of catalog.vendors) {
       const row = works.slice(i, i + 3)
       if (!row.length) break
       current.push('<grid>' + row.map(w => {
-        const img = previewUrl(w) ? `<img href="${x(previewUrl(w))}"/>` : ''
+        const img = localPreview(w) ? `<img path="@./${x(w.preview)}"/>` : previewUrl(w) ? `<img href="${x(previewUrl(w))}"/>` : ''
         return `<column width-ratio="${(1 / row.length).toFixed(4)}">${img}<p><a href="${x(workUrl(w))}"><b>${x(title(w, 'zh'))}</b></a></p><p>@${x(w.author)} · ♥ ${formatLikes(w.likes)}</p></column>`
       }).join('') + '</grid>')
     }

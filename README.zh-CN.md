@@ -7,7 +7,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 ![作品](https://img.shields.io/badge/%E4%BD%9C%E5%93%81-1266-6b4eff)
 ![模型](https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-3-ff7a59)
-![更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--02-2ea44f)
+![更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--03-2ea44f)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · **简体中文**

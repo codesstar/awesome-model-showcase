@@ -7,7 +7,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 ![Works](https://img.shields.io/badge/Works-1266-6b4eff)
 ![Model](https://img.shields.io/badge/Model-3-ff7a59)
-![updated](https://img.shields.io/badge/updated-2026--12--02-2ea44f)
+![updated](https://img.shields.io/badge/updated-2026--12--03-2ea44f)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 **English** · [简体中文](README.zh-CN.md)

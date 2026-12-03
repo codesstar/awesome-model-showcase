@@ -78,7 +78,8 @@ function readme(lang) {
     '[![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)',
   ].join('\n'), '')
   out.push(langSwitch(lang), '')
-  if (site.feishu_url) out.push(`**📄 ${s.feishu}：[${site.title_zh}](${site.feishu_url})**`, '')
+  // Only link the Feishu doc once it is shared publicly; until then only the bot can open it.
+  if (site.feishu_url && site.feishu_shared) out.push(`**📄 ${s.feishu}：[${site.title_zh}](${site.feishu_url})**`, '')
   out.push('</div>', '', s.intro(allWorks.length, liveModels.length), '')
 
   out.push(`## 📑 ${s.index}`, '', `| ${s.vendor} | ${s.model} | ${s.released} | ${s.works} |`, '|---|---|---|---|')

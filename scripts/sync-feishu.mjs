@@ -12,15 +12,29 @@ if (!files.length) throw new Error('Run node scripts/build-feishu.mjs first')
 const sitePath = path.join(ROOT, 'data/site.json')
 const site = JSON.parse(await readFile(sitePath, 'utf8'))
 
+// The local Clash setup sends everything through a residential exit that can't reach Feishu.
+// Its 127.0.0.1:7896 listener goes DIRECT, so lark-cli is pointed there (override with LARK_PROXY).
+const proxy = process.env.LARK_PROXY ?? 'http://127.0.0.1:7896'
+const env = { ...process.env, HTTPS_PROXY: proxy, HTTP_PROXY: proxy, https_proxy: proxy, http_proxy: proxy, ALL_PROXY: '', all_proxy: '' }
+
+// lark-cli reads @files (chunks and local images) relative to its working directory, so it runs from the repo root.
+// An image that fails to upload still leaves the text in place (data.result === 'success'); those are counted, not fatal.
+let imageFailures = 0
 function lark(args) {
-  const output = execFileSync('lark-cli', [...args, '--as', 'bot'], { cwd: dir, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 })
-  const result = JSON.parse(output)
-  if (!result.ok) throw new Error(output)
+  let output
+  try {
+    output = execFileSync('lark-cli', [...args, '--as', 'bot'], { cwd: ROOT, env, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 })
+  } catch (error) {
+    output = error.stdout
+  }
+  const result = JSON.parse(output.slice(output.indexOf('{')))
+  imageFailures += (result.data?.local_resource_failures || []).length
+  if (!result.ok && result.data?.result !== 'success') throw new Error(output)
   return result
 }
 
-// lark-cli only reads @files relative to the working directory.
-const first = `@./${files[0]}`
+const chunkArg = file => `@./out/feishu/${file}`
+const first = chunkArg(files[0])
 if (!site.feishu_doc) {
   const { data } = lark(['docs', '+create', '--api-version', 'v2', '--content', first])
   site.feishu_doc = data.document.document_id
@@ -32,7 +46,7 @@ if (!site.feishu_doc) {
   console.log(`overwrote ${site.feishu_url}`)
 }
 for (const file of files.slice(1)) {
-  lark(['docs', '+update', '--api-version', 'v2', '--doc', site.feishu_doc, '--command', 'append', '--content', `@./${file}`])
+  lark(['docs', '+update', '--api-version', 'v2', '--doc', site.feishu_doc, '--command', 'append', '--content', chunkArg(file)])
   process.stdout.write('.')
 }
-console.log(`\nsynced ${files.length} chunks`)
+console.log(`\nsynced ${files.length} chunks${imageFailures ? `, ${imageFailures} images failed to upload (check the app's drive scopes)` : ''}`)
