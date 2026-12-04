@@ -20,10 +20,12 @@ const env = { ...process.env, HTTPS_PROXY: proxy, HTTP_PROXY: proxy, https_proxy
 // lark-cli reads @files (chunks and local images) relative to its working directory, so it runs from the repo root.
 // An image that fails to upload still leaves the text in place (data.result === 'success'); those are counted, not fatal.
 let imageFailures = 0
+// site.feishu_profile picks the lark-cli profile (app) the doc belongs to.
+const profileArgs = site.feishu_profile ? ['--profile', site.feishu_profile] : []
 function lark(args) {
   let output
   try {
-    output = execFileSync('lark-cli', [...args, '--as', 'bot'], { cwd: ROOT, env, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 })
+    output = execFileSync('lark-cli', [...args, '--as', 'bot', ...profileArgs], { cwd: ROOT, env, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 })
   } catch (error) {
     output = error.stdout
   }
